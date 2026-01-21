@@ -1,0 +1,58 @@
+:root{
+  /* Color tokens (PDF-inspired, dark conversion) */
+  --bg: #000;
+  --surface: #070707;
+  --surface-2: #0c0c0c;
+  --border: rgba(255,255,255,0.12);
+  --text: rgba(255,255,255,0.92);
+  --muted: rgba(255,255,255,0.72);
+  --faint: rgba(255,255,255,0.56);
+
+  /* PDF accents: salmon title + warm gold + red */
+  --accent: #ff8e8e;     /* salmon/pink like the PDF headings */
+  --accent-2: #d6a84f;   /* gold border / highlights */
+  --accent-red: #c51515; /* deep red accents */
+
+  --shadow: 0 14px 40px rgba(0,0,0,0.62);
+
+  /* Typography (PDF vibe: serif display + condensed caps) */
+  --font-display: "Cinzel", Georgia, "Times New Roman", Times, serif;
+  --font-condensed: "Oswald", "Arial Narrow", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  --lh-tight: 1.1;
+  --lh-snug: 1.28;
+  --lh-normal: 1.62;
+
+  /* Spacing (slightly more "page" breathing room) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.75rem;
+  --space-7: 2.25rem;
+  --space-8: 3rem;
+  --space-9: 3.75rem;
+  --space-10: 4.5rem;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+
+  --container: 980px;
+}
+
+@media (min-width: 900px){
+  :root{
+    --text-3xl: 2.75rem;
+  }
+}
